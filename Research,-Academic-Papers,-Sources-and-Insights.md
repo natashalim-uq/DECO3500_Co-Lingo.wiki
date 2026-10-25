@@ -3,7 +3,7 @@
 
 This page covers the published literature and how they helped shape the design of our first domain ideas before BMO. Our reading happened in two stages, because the project changed domain in Week 4. Everything from Weeks 2 and 3 belongs to an earlier fashion concept and is kept here as design history. The workplace language literature is what the final BMO concept rests on. 
 
-Our interviews, prototype testing and the analysis of them are on the [[Primary-User-Context-Research-Data-Collection-and-Analysis]] page.
+Our interviews, prototype testing and the analysis of them are on the [[Primary user Context research, data collection, analysis and Insights]] page.
 
 ---
 
