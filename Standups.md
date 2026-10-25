@@ -1,4 +1,4 @@
-**Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** DECO3500 Team 5
+**Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** 05
 
 This page covers both stand-ups, the feedback from each, and what we changed afterwards. The first was our design proposal in Week 5, a week after the project changed domain. The second was the formative progress stand-up in Week 9.
 
