@@ -1,4 +1,4 @@
-**Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** DECO3500 Team 5
+**Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** 05
 
 This page covers the published literature behind Co-Lingo and how it shaped the design. Our reading happened in two stages, because the project changed domain in Week 4. Everything from Weeks 2 and 3 belongs to an earlier fashion concept and is kept here as design history. The workplace language literature is what the final BMO concept rests on.
 
