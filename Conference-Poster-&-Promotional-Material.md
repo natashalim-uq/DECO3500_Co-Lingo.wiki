@@ -1,6 +1,3 @@
 ## Poster
 
 --
-## Website
-
---
