@@ -1,9 +1,8 @@
 **Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** DECO3500 Team 5
 
+This page covers the published literature behind Co-Lingo and how it shaped the design. Our reading happened in two stages, because the project changed domain in Week 4. Everything from Weeks 2 and 3 belongs to an earlier fashion concept and is kept here as design history. The workplace language literature is what the final BMO concept rests on.
 
-This page covers the published literature and how they helped shape the design of our first domain ideas before BMO. Our reading happened in two stages, because the project changed domain in Week 4. Everything from Weeks 2 and 3 belongs to an earlier fashion concept and is kept here as design history. The workplace language literature is what the final BMO concept rests on. 
-
-Our interviews, prototype testing and the analysis of them are on the [[Primary user Context research, data collection, analysis and Insights]] page.
+Our interviews, prototype testing and the analysis of them are on the [[Primary user Context research, data collection, analysis and Insights]] page. Full citations for everything named here are on the [[References]] page.
 
 ---
 
@@ -24,6 +23,10 @@ The useful lesson was about how we were searching. We had been looking for paper
 ### Post-pivot: language learning for work proficiency (Week 4 onward)
 
 #### Workplace language as its own skill
+
+**Bachman and Clark (1987)** argue that language proficiency is multidimensional and that standardised measures do not capture the whole of it. A score reflects what the test was built to measure, which may not be the ability to communicate in a real situation.
+
+> **What we took from it:** This is the oldest paper we used and the one that sets up the rest. If a proficiency score does not tell you whether someone can hold their own in a meeting, then a worker who passed their English requirement can still be stuck, and the pain point our users describe is real rather than a sign of poor preparation. It also ruled out a design direction, since our early app sketches tracked each word as new, practising, familiar or mastered.
 
 **Roberts (2010)** describes migrant workers facing a *double socialisation*: they learn the language, and separately they learn the discourse and cultural practices of the workplace itself. Workers who do not pick up the second one carry a *linguistic penalty*, regardless of their general fluency.
 
@@ -67,7 +70,7 @@ The useful lesson was about how we were searching. We had been looking for paper
 
 ### What the literature changed, and what it challenged
 
-The post-pivot reading did three things to the project. Roberts and Kirilova narrowed the problem from English to workplace discourse, which is the single most important move the project made. Neeley and Kirilova together explained why the problem is self-concealing, since the people affected are the least likely to raise it. Gao et al. and Li et al. told us that whatever we built would change the behaviour of everyone in the room, not just the user.
+The post-pivot reading did three things to the project. Bachman and Clark, Roberts and Kirilova narrowed the problem from English to workplace discourse, which is the single most important move the project made. Neeley and Kirilova together explained why the problem is self-concealing, since the people affected are the least likely to raise it. Gao et al. and Li et al. told us that whatever we built would change the behaviour of everyone in the room, not just the user.
 
 The literature also argued against part of our concept. Eraut, Newton and Kusmierczyk all identify colleagues as the main mechanism of workplace learning, and our own prototype testing showed participants asking a person before using the robot. A device that positions itself as the first place to go is working against the thing that already works. This is why we describe BMO as a bridge back into the conversation rather than a replacement for the colleague who would otherwise explain, and why "does the coworker's behaviour change" is on our evaluation list.
 
@@ -97,7 +100,7 @@ That shaped BMO in three ways. We kept the explanation short and situated, so it
 
 Our sources shaped the project in three stages.
 
-**1. Narrowing the problem.** Roberts, Newton and Kusmierczyk, and Kirilova et al. moved us from "language learning for work", which tutor and peer feedback had already flagged as too broad, toward the gap between general fluency and workplace discourse. Peers had asked whether we were teaching English or supporting communication, and this reading is what let us answer that question properly rather than just narrowing the audience.
+**1. Narrowing the problem.** Bachman and Clark, Roberts, Newton and Kusmierczyk, and Kirilova et al. moved us from "language learning for work", which tutor and peer feedback had already flagged as too broad, toward the gap between general fluency and workplace discourse. Bachman and Clark gave us the reason a measurement-based product would not help, and the other three gave us the thing to build instead. Peers had asked whether we were teaching English or supporting communication, and this reading is what let us answer that question properly rather than just narrowing the audience.
 
 **2. Justifying the social framing.** Neeley and Eraut established that the problem is participation rather than vocabulary. Neeley explains why people stay quiet, and Eraut explains why the colleague relationship is the thing worth protecting. Both fed into our ethical position that the tool should not turn someone's uncertainty into a visible label, and into the requirement that help stays discreet.
 
@@ -105,7 +108,7 @@ Our sources shaped the project in three stages.
 
 Read together, these three stages explain why the final concept looks the way it does. The first stage set the content, meaning workplace phrases and intended meaning rather than vocabulary. The second set the manner, meaning discreet and non-labelling. The third set the limits, meaning that proactive interruption is a risk rather than a feature, and that the group matters as much as the individual. We should be clear that the published evidence supports these as design directions. None of it demonstrates that BMO works, and Wang et al. confirm there is not much published evidence about tools like ours in workplace settings at all.
 
-The fashion sources belong to a different stage and are listed separately below. We include them because the gap between what we found there and what we found in the second domain is part of our process. In the first domain we could not find research that told us anything about people interacting with each other, and in the second we found more than we could use.
+The fashion sources belong to a different stage and are marked as design history on the [[References]] page. We keep them because the gap between what we found there and what we found in the second domain is part of our process. In the first domain we could not find research that told us anything about people interacting with each other, and in the second we found more than we could use.
 
 ---
 
@@ -113,7 +116,7 @@ The fashion sources belong to a different stage and are listed separately below.
 
 | ID | Insight | Source |
 | --- | --- | --- |
-| **I1** | Fluency and participation are different problems. Someone can have the language and still not have access to the conversation. | Roberts (2010), Neeley (2013) |
+| **I1** | Fluency and participation are different problems. Someone can have the language, and the test score to prove it, and still not have access to the conversation. | Bachman & Clark (1987), Roberts (2010), Neeley (2013) |
 | **I2** | The barrier to asking is social rather than informational. Anxiety tracked perceived fluency rather than actual ability, and our own participants described avoiding embarrassment. A tool that makes help visible may solve the information problem while worsening the social one. | Neeley (2013), Kirilova et al. (2024), Round 1 synthesis |
 | **I3** | Colleagues are the existing system, and it mostly works. The opportunity is to reduce friction in that process rather than route around it. | Eraut (2004), Newton & Kusmierczyk (2011), formative prototype feedback |
 | **I4** | Interventions in a conversation affect everyone present. An evaluation that only asks the newcomer whether it helped will miss half the effect. | Li et al. (2023), Gao et al. (2015) |
@@ -127,46 +130,4 @@ I1 and I7 are of a different kind. I1 is the reframing that made the project coh
 
 ---
 
-## Reference
-
-### Workplace communication and language learning
-
-Eraut, M. (2004). Informal learning in the workplace. *Studies in Continuing Education*, 26(2), 247–273. https://doi.org/10.1080/158037042000225245
-
-Kirilova, M., Tranekjær, L., Svendsen Pedersen, M., & Holmen, A. (2024). *Language learning in the workplace: Literature review and recommendations* (Studies in Parallel Language Use, Vol. C17). University of Copenhagen, Centre for Internationalisation and Parallel Language Use. https://cip.ku.dk/udvikling-og-forskning/forskning/studier_i_parallelsproglighed/C17-Language_learning_in_the_workplace-literature_review_and_recommendations.pdf
-
-Neeley, T. (2013). Language matters: Status loss and achieved status distinctions in global organizations. *Organization Science*, 24(2), 476–497. https://doi.org/10.1287/orsc.1120.0739
-
-Newton, J., & Kusmierczyk, E. (2011). Teaching second languages for the workplace. *Annual Review of Applied Linguistics*, 31, 74–92. https://doi.org/10.1017/S0267190511000080
-
-Roberts, C. (2010). Language socialization in the workplace. *Annual Review of Applied Linguistics*, 30, 211–227. https://doi.org/10.1017/S0267190510000127
-
-### Technology, agents and multilingual collaboration
-
-Fung, K. C., Fung, K. Y., Lui, R. T. L., Mow, W. H., & Sin, K. F. (2025). Effects of different demographics when evaluating interactive robot-empowered language learning in human-robot interaction. In *HRI '25: Proceedings of the 2025 ACM/IEEE International Conference on Human-Robot Interaction* (pp. 1010–1014). https://dl.acm.org/doi/10.5555/3721488.3721612
-
-Gao, G., Yamashita, N., Hautasaari, A. M. J., & Fussell, S. R. (2015). Improving multilingual collaboration by displaying how non-native speakers use automated transcripts and bilingual dictionaries. In *Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems* (pp. 3463–3472). ACM. https://doi.org/10.1145/2702123.2702498
-
-Li, X., et al. (2023). Improving non-native speakers' participation with an automatic agent in multilingual groups. *Proceedings of the ACM on Human-Computer Interaction*, 7(GROUP). https://doi.org/10.1145/3567562
-
-Wang, Y., Zhang, Z. J., & Zhou, H. (2026). Artificial intelligence in language learning: A twenty-year scoping review of applications, research methods, and outcomes. *Research Synthesis in Applied Linguistics*. https://doi.org/10.1080/29984475.2026.2647961
-
-### Design ethics
-
-Ethics for Designers. (n.d.). *Ethical disclaimer*. https://www.ethicsfordesigners.com/ethical-disclaimer
-
-Loke, L., & Matthews, B. (2020). Scaffolding of interaction design education towards ethical design thinking. In G. Melles (Ed.), *Design thinking in higher education: Interdisciplinary encounters* (pp. 165–181). Springer. https://doi.org/10.1007/978-981-15-5780-4_8
-
-### Pre-pivot: fashion domain (Weeks 2 to 3, not the final concept)
-
-Baje, R. M., De Guzman, J. A. M., Pangan, G. N., Quiatchon, A. M., & Intal, G. L. D. (2023). Chérie: A proposed design for a mobile application with AI outfit assistance and 3D virtual wardrobe. In *Proceedings of the 2023 9th International Conference on Industrial and Business Engineering* (pp. 115–124). ACM. https://doi.org/10.1145/3629378.3629415
-
-Wang, X.-Y., & Sun, Y. (2024). An AI-powered wardrobe donation and exchange platform using artificial intelligence and computer vision. In *Proceedings of the 2024 4th International Conference on Internet and E-Business* (pp. 34–39). ACM. https://doi.org/10.1145/3690001.3690021
-
-### Team-generated materials
-
-Our own interview syntheses, prototype feedback and design artefacts are listed on the [[References]] page, which also records their provenance and the limits on quoting them.
-
----
-
-**Related pages:** [[Problem-and-Solution]] · [[Primary-User-Context-Research-Data-Collection-and-Analysis]] · [[Ethical-Considerations]] · [[Design-Process-Overview]] · [[References]]
+**Related pages:** [[References]] · [[Problem-and-Solution]] · [[Primary user Context research, data collection, analysis and Insights]] · [[Ethical-Considerations]] · [[Design-Process-Overview]]
