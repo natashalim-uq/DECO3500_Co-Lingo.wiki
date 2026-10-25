@@ -1,6 +1,6 @@
 **Prototype:** Co-Lingo / BMO · **Intended setting:** a shared workplace / onboarding simulation · **Primary task:** explain unfamiliar corporate jargon in plain English.
 
-> **Access status as checked on 22 October 2026:** The public repository's [prototype/README.md](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/README.md) is still a starter template. It does **not** contain a confirmed hosted prototype URL, runnable source code or verified installation instructions. For this reason, this Wiki page cannot truthfully provide a live link or claim that an untested feature works. The team should replace the access-status section once it has checked the final build.
+> **Access status as checked on 22 October 2026:** The public repository's [prototype/README.md](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/README.md) is still a starter template. It does **not** contain a confirmed hosted prototype URL, runnable source code or verified installation instructions. For this reason, this Wiki page cannot truthfully provide a live link or claim that an untested feature works.
 
 ## 1. What to expect
 
