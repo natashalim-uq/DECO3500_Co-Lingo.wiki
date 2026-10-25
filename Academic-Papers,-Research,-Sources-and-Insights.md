@@ -1,5 +1,3 @@
-# Academic Papers, Research, Sources and Insights
-
 **Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** DECO3500 Team 5
 
 Our literature covers two questions: why workplace language is a distinct problem from general English, and what happens when technology is introduced into a multilingual conversation.
