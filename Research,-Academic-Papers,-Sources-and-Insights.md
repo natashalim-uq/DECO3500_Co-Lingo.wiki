@@ -130,4 +130,4 @@ I1 and I7 are of a different kind. I1 is the reframing that made the project coh
 
 ---
 
-**Related pages:** [[References]] · [[Problem-and-Solution]] · [[Primary user Context research, data collection, analysis and Insights]] · [[Ethical-Considerations]] · [[Design-Process-Overview]]
+**Related pages:** [[References]] · [[Problem-and-Solution]] · [[Primary user Context research, data collection, analysis and Insights]] · [[Ethical-Considerations]] · [[Design-Process-Methods,-Activities-and-Outcomes]]
