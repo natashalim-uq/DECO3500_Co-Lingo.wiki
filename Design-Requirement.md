@@ -1,5 +1,3 @@
-# Design Requirements
-
 **Project:** Co-Lingo / BMO · **Team:** 05
 
 Items marked **[confirm]** need checking against the final build before submission.
