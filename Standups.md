@@ -22,7 +22,7 @@ We spent Week 3 brainstorming inside the fashion domain and looking for more res
 
 The turn-taking outfit suggestion was a fair fix for the social and mobile problem, but it did not fix the thing underneath it, which was that we had no evidence anyone needed the product. We took the diagnosis and applied it to a different domain instead.
 
-In Week 4 we moved to language learning for work proficiency. This is documented more fully on the [[Research]] page, which keeps the fashion papers as design history.
+In Week 4 we moved to language learning for work proficiency. This is documented more fully on the [[Secondary-Research,-Academic-Papers,-Sources-and-Insights]] page, which keeps the fashion papers as design history.
 
 ---
 
