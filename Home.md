@@ -1,6 +1,6 @@
 # BMO
 
-![BMO Prototype](Prototype3_Cropped.png)
+![Co-Lingo BMO Prototype 3](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype3_Cropped.png?raw=true)
 
 ---
 
@@ -31,11 +31,11 @@ BMO is a present, low-friction desk companion that workers can quietly consult m
 
 ---
 
-## How We Got Here — The Pivot
+## How We Got Here and Our Pivots
 
 The team initially prototyped a mobile app (built in Figma, Week 8): a Duolingo-style language learning app focused on corporate vocabulary — terms like *deadline*, *feedback*, *collaborate*, and *stakeholder*.
 
-We pivoted away from the app after recognising a core tension from user feedback: a screen-based learning tool required workers to **fully disengage** from the current conversation to use it. This contradicted what our research surfaced — that ESL workers already feel self-conscious in meetings, and being seen staring at a phone only heightens that anxiety. A physical, ambient helper that sits on the desk keeps the worker present and grounded in the moment.
+We pivoted away from the app after recognising a core tension from user feedback: a screen-based learning tool required workers to **fully disengage** from the current conversation to use it. This contradicted what our research surfaced, that ESL workers already feel self-conscious in meetings, and being seen staring at a phone only heightens that anxiety. A physical, ambient helper that sits on the desk keeps the worker present and grounded in the moment.
 
 *Prototype 1 (Week 8 design exhibit):* Used ChatGPT as the robot's interface — users spoke their question aloud and received a spoken answer.
 
@@ -43,12 +43,12 @@ We pivoted away from the app after recognising a core tension from user feedback
 
 ## Future Directions
 
-- **Active listening** — BMO listens to conversations in real-time, tracks context, and proactively flags jargon; workers can ask BMO to recap what was said and clarify what colleagues meant
-- **Earpiece support** — so workers can whisper questions and receive answers privately, avoiding the perception of interrupting the room
-- **On-screen subtitles** — display answers visually alongside spoken responses
-- **Multi-language support** — accept questions and respond in the worker's native language
-- **Group facilitation** — act as an icebreaker facilitator or onboarding helper for a cohort of new ESL workers
-- **Reduced interaction time** — streamline how long a worker needs to engage with BMO to get an answer
+- **Active listening**: BMO listens to conversations in real-time, tracks context, and proactively flags jargon; workers can ask BMO to recap what was said and clarify what colleagues meant
+- **Earpiece support**: so workers can whisper questions and receive answers privately, avoiding the perception of interrupting the room
+- **On-screen subtitles**: display answers visually alongside spoken responses
+- **Multi-language support**: accept questions and respond in the worker's native language
+- **Group facilitation**: act as an icebreaker facilitator or onboarding helper for a cohort of new ESL workers
+- **Reduced interaction time**: streamline how long a worker needs to engage with BMO to get an answer
 
 
 ---
