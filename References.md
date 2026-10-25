@@ -1,11 +1,4 @@
-# References — Co-Lingo (BMO)
-
-**Course:** DECO3500 Social & Mobile Computing  
-**Team:** Co-Lingo, Team 5  
-**Updated:** 22 October 2026  
-**Citation style:** APA 7 (as closely as possible for course and unpublished project materials).
-
-This page is a consolidated reference list for the Co-Lingo GitHub Wiki. **Research publications, our team's primary research, and coursework are identified separately** so readers can distinguish published evidence from prototype feedback and design claims. Only cite a source for claims that source actually supports. Earlier explorations of fashion and a robot-plus-phone app are **design history**, not BMO's final feature list.
+**Research publications, our team's primary research, and coursework are identified separately** so readers can distinguish published evidence from prototype feedback and design claims. Only cite a source for claims that source actually supports. Earlier explorations of fashion and a robot-plus-phone app are **design history**, not BMO's final feature list.
 
 ## 1. Research literature and design ethics
 
