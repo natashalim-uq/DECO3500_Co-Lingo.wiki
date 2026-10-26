@@ -5,7 +5,7 @@
 ---
 
 **Project:** Co-Lingo — BMO, a contextual workplace-language companion  
-**Related Wiki pages:** [[Design-Process-Overview]] · [[Ethical-Considerations]]  
+**Related Wiki pages:** [[Ethical-Considerations]]  
 **Project repository:** [DECO3500_Co-Lingo](https://github.com/natashalim-uq/DECO3500_Co-Lingo)
 
 
