@@ -251,19 +251,21 @@ The app had educational potential for preparation or independent practice. Howev
 
 This concern is consistent with our primary evidence: [Round 1 interviews](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) describe workplace exchanges happening too quickly for users to stop, search and return; [Round 2 interviews](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround2.md) similarly value one-step, immediate assistance. These findings **support the rationale for a pivot**; they do not constitute a controlled comparative test proving that the Figma app failed.
 
-### B. The robot takes physical shape
+Instead of putting our solution into an app that requires the full attention of a user from conversations, hence not making them fully present. We tried to think of different ways in how a language assistant could be mobile while also still not require the full attention of the user, which was based on some of our interview feedback. The solution needed to also be social and aided communication and understanding in real-time. Hence we came up with a physical robot as our idea.
 
-Alongside the app, the companion idea moved from a description to a drawing. This is our earliest sketch of BMO, and it is where the project first had an object rather than a concept.
+### B. Earliest sketch of the robot
+
+Alongside the app, the companion idea moved from a description to a drawing. This is our earliest sketch of BMO. We wanted it to have a screen where users could either type or speak into, with the help of AI agents which can enable that. We also added wheels so that it is portable and can move around the office. An antenna so it could be connected to the office WiFi and translate words.
 
 ![Earliest low-fidelity sketch of BMO](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype_LowFidelity.jpg)
 
 *Figure 6. The earliest sketch of BMO, drawn while the app was still the leading option.*
 
-Later that week we went shopping for the physical materials, which is the point the robot stopped being a thought experiment and became something we had to actually build.
+After refining our idea, we made a much clearer sketch of BMO with more details. Later that week we went shopping for the physical materials to build the prototype.
 
 ### C. Prototype 1: cardboard BMO with a ChatGPT-powered interaction
 
-At the **Week 8 second team stand-up and design exhibit**, we demonstrated an early **physical cardboard robot** with a screen. We used **ChatGPT as the prototype's explanation interface**: a participant could speak, ask what a corporate expression meant and receive an explanation. This let us demonstrate the concept quickly without pretending that we had already built a complete autonomous conversational system.
+At the **Week 8 second team stand-up and design exhibit**, we demonstrated an early **physical cardboard robot** with a screen. We used **ChatGPT as the prototype's explanation interface**: a participant could speak, ask what a corporate expression meant and receive an explanation. Since this prototype was still very early, we stuck with using ChatGPT interface instead of making a new one since most people are familiar with it so testing with it should be faster and simpler rather than coding a new one from scratch. It also fit our main goal which was to allow ESL workers to understand the context of corporate jargon in the conversation, enabling mutual understanding between co-workers.
 
 | | |
 | --- | --- |
