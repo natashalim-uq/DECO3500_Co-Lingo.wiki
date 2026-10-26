@@ -24,10 +24,6 @@
 
 ---
 
-# Part A — Reserved for Weeks 1–6
-
-*These sections are intentionally blank to avoid attributing undocumented activities to our teammates. Each can later contain meeting notes, evidence, photographs, decisions, named contributions and reflections.*
-
 ## Week 2 — [Team to complete]
 - **Focus / design question:** [Add]
 - **Activities and artefacts:** [Add]
@@ -65,7 +61,6 @@
 
 ---
 
-# Part B — Our documented design journey, Weeks 7–12
 
 ## Week 7 — From language learning to participation in a real conversation
 
