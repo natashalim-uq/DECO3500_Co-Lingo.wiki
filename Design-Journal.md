@@ -205,7 +205,7 @@ We prepared to describe clearly which elements were **working in the demonstrati
 
 The **Week 12 tradeshow** brought together our physical turquoise BMO robot, its friendly screen face, voice-based explanation demonstration and our presentation posters. Visitors could encounter the concept as a tangible workplace companion rather than only an app mock-up. The photo below shows the exhibit with its screen turned on and poster materials behind it.
 
-![BMO during Week 12 tradeshow with smiling screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/wiki-import/assets/BMO_week12_tradeshow_smiling_screen.jpg)
+![BMO during Week 12 tradeshow with smiling screen](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype3_Cropped.png?raw=true)
 
 *Figure 6. Team-provided photo of BMO at the Week 12 tradeshow. The friendly screen face and physical display support the intended approachable identity; the image does not demonstrate speech-recognition accuracy.*
 
