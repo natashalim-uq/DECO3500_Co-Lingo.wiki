@@ -67,7 +67,7 @@ We built both candidate directions rather than arguing about them. The first was
 
 | | |
 | --- | --- |
-| ![Low-fidelity sketch of the mobile app](REPLACE_WITH_LOWFI_SKETCH_URL) | ![Week 8 Figma app](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Home.png) |
+| ![Low-fidelity sketch of the mobile app](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/design/low-fidelity/Low-Fid%20Prototype%201%20of%202.png) | ![Week 8 Figma app](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Home.png) |
 
 *Figure 2. Left: low-fidelity sketch of the mobile app. Right: the Week 8 Figma app, kept as an explored alternative rather than the final product.*
 
@@ -75,7 +75,7 @@ The second was a cardboard robot with a tablet face, using ChatGPT as a stand-in
 
 | | |
 | --- | --- |
-| ![Prototype 1 sketch](REPLACE_WITH_PROTOTYPE1_SKETCH_URL) | ![Prototype 1 build](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype1_Full.jpeg) |
+| ![Prototype 1 sketch](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype1_Sketch.png) | ![Prototype 1 build](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype1_Full.jpeg) |
 
 *Figure 3. Left: Prototype 1 sketch. Right: Prototype 1, the build that participants actually tested in Week 8.*
 
@@ -93,7 +93,7 @@ We halved the size of the robot and removed its wheels, for two separate reasons
 
 | | |
 | --- | --- |
-| ![The earlier wheeled build](REPLACE_WITH_WHEELED_BUILD_URL) | ![Sketch of the final BMO](REPLACE_WITH_PROTOTYPE3_SKETCH_URL) |
+| ![The earlier wheeled build](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototoype2_FrontNoScreen.png) | ![Sketch of the final BMO](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype3_Sketch.png) |
 
 *Figure 4. Left: the earlier wheeled build. Right: the sketch of the final BMO, smaller and without wheels.*
 
