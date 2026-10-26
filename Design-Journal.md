@@ -451,7 +451,7 @@ The repository contains artefacts for the Week 8 Figma designs, physical prototy
 
 | | | |
 | --- | --- | --- |
-| ![Prototype 1 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype1_Sketch.jpg) | ![Prototype 2 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype2_Sketch.png) | ![Prototype 3 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype3_Sketch.png) |
+| ![Prototype 1 sketch](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype1_Sketch.png) | ![Prototype 2 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype2_Sketch.png) | ![Prototype 3 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype3_Sketch.png) |
 | **Prototype 1**, Week 8 | **Prototype 2**, Week 10 | **Prototype 3**, Weeks 11 and 12 |
 
 *Figure 16. Three sketches, three stages of the same idea.*
