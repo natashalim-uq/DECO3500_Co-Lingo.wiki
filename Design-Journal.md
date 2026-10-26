@@ -1,6 +1,9 @@
-# Co-Lingo / BMO — Group Design Journal (Weeks 1–12)
+**Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** 05
 
-**DECO3500 — Social & Mobile Computing | Team 05 | Semester 2, 2026**  
+---
+## Weeks (3-12)
+---
+
 **Project:** Co-Lingo — BMO, a contextual workplace-language companion  
 **Related Wiki pages:** [[Design-Process-Overview]] · [[Ethical-Considerations]]  
 **Project repository:** [DECO3500_Co-Lingo](https://github.com/natashalim-uq/DECO3500_Co-Lingo)
@@ -24,13 +27,6 @@
 # Part A — Reserved for Weeks 1–6
 
 *These sections are intentionally blank to avoid attributing undocumented activities to our teammates. Each can later contain meeting notes, evidence, photographs, decisions, named contributions and reflections.*
-
-## Week 1 — [Team to complete]
-- **Focus / design question:** [Add]
-- **Activities and artefacts:** [Add]
-- **Research or tutor feedback:** [Add]
-- **Decision and rationale:** [Add]
-- **Reflection / next step:** [Add]
 
 ## Week 2 — [Team to complete]
 - **Focus / design question:** [Add]
