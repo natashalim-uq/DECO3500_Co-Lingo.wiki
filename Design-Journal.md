@@ -158,6 +158,8 @@ The most frequent comment, raised by at least four separate groups, was a questi
 
 Three pieces of feedback went further than scope. One group asked how we would support workers who need help but do not want coworkers to know they are struggling. Another pointed out that our mutual learning claim looked one-sided, since the lower-proficiency person mainly receives help, and suggested designing so both people benefit. A third challenged the premise directly: jargon is learned firsthand, it is not always necessary, and native speakers who are new to an industry do not know it either. Others suggested alternative investigation methods such as workplace observation and self-rating before, during and after work, and warned that AI can be wrong or misleading with language.
 
+The full set of comments is archived on the [peer feedback page](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/feedback%20from%20week%209%20standup).
+
 ### What we learned
 
 Taken together, the feedback did three things to the project. The learn-a-language versus communicate-at-work question became the thing we had to resolve before anything else, and resolving it toward communication is what eventually narrowed us to jargon. The challenge that native speakers also struggle with jargon initially felt like an objection, but it turned out to strengthen the concept: it meant we could frame the tool around newcomers generally rather than ESL workers specifically, which removes the stigma problem a later interview participant raised independently. The question about people who do not want colleagues to know they are struggling went straight into our interview guide, and privacy and discretion stayed a requirement from that point to the final build.
@@ -166,7 +168,7 @@ Taken together, the feedback did three things to the project. The learn-a-langua
 
 We kept the domain and narrowed the framing toward workplace communication. The next step was to stop reasoning about what users might want and ask them.
 
-**Evidence:** [Week 5 design proposal](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/docs) · Peer feedback forms, Week 5
+**Evidence:** [Week 5 design proposal](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/process) · [Peer feedback archive](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/feedback%20from%20week%209%20standup)
 
 ---
 
@@ -228,35 +230,68 @@ We continued exploring a language-learning interface while keeping a second desi
 
 ### A. We built a corporate-vocabulary Figma app
 
-We created a [working visual/interactive Figma Make app prototype](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0) inspired by Duolingo's learning approach, but tailored to **workplace and business terminology**. Its topics and word examples included **KPIs, deadline, presentation, feedback, agenda, collaborate, and stakeholder**. The screens explored daily vocabulary, practice, progress tracking and a collection of learned words. This was a genuine Week 8 design artefact—not a hypothetical app idea.
+We started on paper. The low-fidelity sketches mapped out a landing page, a home screen built around a word of the day, a practice flow, a saved-words collection, progress tracking and a profile. Sketching first let us settle the structure before committing to any visual design.
 
-![Week 8 Figma app home screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Home.png)
+| | |
+| --- | --- |
+| ![Low-fidelity app sketches, page 1](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/low-fidelity/Low-Fid%20Prototype%201%20of%202.png) | ![Low-fidelity app sketches, page 2](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/low-fidelity/Low-Fid%20Prototype%202%20of%202.png) |
 
-*Figure 1. Week 8 Figma home screen: word-of-the-day, practice and streak features. [Open the original interactive Figma prototype](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0).*
+*Figure 4. Our low-fidelity app sketches. Left: the landing and home screens. Right: the remaining pages, covering practice, words, progress and profile.*
 
-![Figma workplace vocabulary list](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Words.png)
+From those sketches we built a [working interactive Figma Make app prototype](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0) inspired by Duolingo's learning approach, but tailored to **workplace and business terminology**. Its topics and word examples included **KPIs, deadline, presentation, feedback, agenda, collaborate, and stakeholder**. This was a genuine Week 8 design artefact rather than a hypothetical app idea.
 
-*Figure 2. Corporate-terminology word library, demonstrating the app's topic focus. Additional screens appear in the [Figma exports folder](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/figma).*
+| | | |
+| --- | --- | --- |
+| ![Figma start screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Start.png) | ![Figma home screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Home.png) | ![Figma words screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Words.png) |
+| ![Figma practice screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Practice.png) | ![Figma progress screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Progress.png) | ![Figma profile screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/figma/Prototype_Figma_Profile.png) |
+
+*Figure 5. The full set of high-fidelity screens: start, home, words, practice, progress and profile. The [interactive version](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0) is still live, and the exports are in the [Figma folder](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/figma).*
 
 The app had educational potential for preparation or independent practice. However, we identified a key mismatch between **practice away from work** and **support at the moment misunderstanding occurs**. To use the app during a meeting, a worker might have to look away, navigate a screen, search a term and interpret the explanation while colleagues continued speaking. The very tool designed to help participation could demand enough attention to make a person miss more of the discussion.
 
 This concern is consistent with our primary evidence: [Round 1 interviews](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) describe workplace exchanges happening too quickly for users to stop, search and return; [Round 2 interviews](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround2.md) similarly value one-step, immediate assistance. These findings **support the rationale for a pivot**; they do not constitute a controlled comparative test proving that the Figma app failed.
 
-### B. We also built Prototype 1: cardboard BMO with a ChatGPT-powered interaction
+### B. The robot takes physical shape
 
-At the **Week 8 second team stand-up/design exhibit** (as recorded by the team), we demonstrated an early **physical cardboard robot** with a screen. We used **ChatGPT as the prototype's explanation interface**: a participant could speak, ask what a corporate expression meant and receive an explanation. This let us demonstrate the concept quickly without pretending that we had already built a complete autonomous conversational system.
+Alongside the app, the companion idea moved from a description to a drawing. This is our earliest sketch of BMO, and it is where the project first had an object rather than a concept.
 
-![First cardboard BMO prototype with inserted screen](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototoype1_Full.jpeg)
+![Earliest low-fidelity sketch of BMO](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype_LowFidelity.jpg)
 
-*Figure 3. Team photograph: early unpainted cardboard BMO with an inserted display. It illustrates the transition from an app-only exploration to a tangible workplace companion (exact capture date to confirm with team records).*
+*Figure 6. The earliest sketch of BMO, drawn while the app was still the leading option.*
+
+Later that week we went shopping for the physical materials, which is the point the robot stopped being a thought experiment and became something we had to actually build.
+
+### C. Prototype 1: cardboard BMO with a ChatGPT-powered interaction
+
+At the **Week 8 second team stand-up and design exhibit**, we demonstrated an early **physical cardboard robot** with a screen. We used **ChatGPT as the prototype's explanation interface**: a participant could speak, ask what a corporate expression meant and receive an explanation. This let us demonstrate the concept quickly without pretending that we had already built a complete autonomous conversational system.
+
+| | |
+| --- | --- |
+| ![Prototype 1 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype1_Sketch.jpg) | ![Prototype 1 build](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype1_Full.jpeg) |
+
+*Figure 7. Left: the Prototype 1 sketch, showing the trolley base, the screen position and the yarn handle. Right: the build itself, an unpainted cardboard body with an inserted display.*
+
+![Prototype 1 positioned on a chair during testing](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype1_InChair.jpeg)
+
+*Figure 8. Prototype 1 in position for a test session. Its size is part of the finding: a device this visible is hard to use without everyone in the room noticing.*
 
 The Week 8 prototyping lecture made this approach defensible. **Houde and Hill (1997)** distinguish between a prototype's *role*, *look and feel*, and *implementation*. Our cardboard form and ChatGPT interaction could test BMO's **role in the exchange** and users' impressions of its physical presence, while the technical implementation remained provisional. The evaluation lecture also asked us to study **multiple people interacting in context**, not only whether a single participant could operate a screen.
+
+### D. Testing at the design exhibit
+
+We ran two test sessions at the exhibit. Each used three people: the participant, one coworker, and a supervisor role played by a researcher. The supervisor delivered a fast verbal briefing containing a process change, an urgent instruction with a deadline and one easily mishearable detail, using real jargon such as QBR, EOD, triage your backlog and circle back. Nobody was told when or whether to use the robot, because we wanted to see the unprompted first instinct.
+
+| | |
+| --- | --- |
+| ![Test session 1](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/evaluation/Test_1.png) | ![Test session 2](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/evaluation/Test_2.png) |
+
+*Figure 9. The team demonstrating the test procedure at the Week 8 design exhibit, with the robot on the table and available to anyone in the conversation.*
 
 ### Decision and reflection
 
 We did **not** erase the app from the project history. It was a valuable prototype that revealed a conflict between gamified, individual learning and real-time collaborative work. The design direction became **BMO as a present, desk-based helper** capable of supporting a workplace conversation with shorter, more contextual explanations. At this point, ChatGPT was an **early interface stand-in**, not evidence that BMO already understood entire meetings or reliably tracked speaker context.
 
-**Evidence:** [Interactive Figma app](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0) · [Figma screen exports](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/figma) · [BMO prototype archive](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · [Week 8 prototype evaluations](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md).
+**Evidence:** [Interactive Figma app](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0) · [Figma screen exports](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/figma) · [Low-fidelity app sketches](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/low-fidelity) · [BMO prototype archive](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · [Week 8 prototype evaluations](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md)
 
 ---
 
@@ -266,9 +301,11 @@ We did **not** erase the app from the project history. It was a valuable prototy
 
 ### Activities and feedback
 
-We reflected on the Week 8 exhibit and early prototype evaluation, alongside the Week 9 formative stand-up checkpoint. The repository's [prototype evaluation synthesis](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md) attributes feedback to **Tom** that the early setup was “just using ... chat,” and that the presentation of information should eventually move beyond a basic text-chat interface. The same synthesis records another tester's concern that the conversation went too quickly to know **which phrase to ask about**. This is a stronger critique than simply disliking the robot's appearance: the prototype did not yet establish enough *contextual advantage* over opening a generic translation or chat service.
+We presented our progress at the Week 9 formative stand-up, where every member spoke to their own contribution. The deck covered our user research findings and analysis methods, how we had incorporated peer feedback, our current experience requirements with supporting interview excerpts, the early prototypes including the robot, and what we had learned from testing. The full deck is in the repository: [Stand-up Week 9](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evidence/Stand-up%20Week%209%20DECO3500.pdf).
 
-Our team therefore explored a **future proactive/context-aware BMO**: a robot that could, with appropriate controls and consent, recognise jargon during a conversation, take account of its context and explain the intended meaning when requested. Participants also suggested value in a future **conversation recap** if unfamiliar expressions were missed in the moment. **These were design possibilities, not implemented Week 8 or Week 12 capabilities.** BMO was **not** a working meeting-note-taking tool.
+We also reflected on the Week 8 exhibit and early prototype evaluation. The repository's [prototype evaluation synthesis](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md) attributes feedback to **Tom** that the early setup was "just using ... chat," and that the presentation of information should eventually move beyond a basic text-chat interface. The same synthesis records another tester's concern that the conversation went too quickly to know **which phrase to ask about**. This is a stronger critique than simply disliking the robot's appearance: the prototype did not yet establish enough *contextual advantage* over opening a generic translation or chat service.
+
+Our team therefore explored a **future proactive and context-aware BMO**: a robot that could, with appropriate controls and consent, recognise jargon during a conversation, take account of its context and explain the intended meaning when requested. Participants also suggested value in a future **conversation recap** if unfamiliar expressions were missed in the moment. **These were design possibilities, not implemented Week 8 or Week 12 capabilities.** BMO was **not** a working meeting-note-taking tool.
 
 ### The trade-off we could not ignore
 
@@ -276,9 +313,9 @@ The same interview research also highlights discomfort about being visibly singl
 
 ### Decision and reflection
 
-Our key shift was from asking *“Can BMO define this phrase?”* to asking *“Can BMO help people maintain shared understanding without breaking the flow of communication?”* This framed the next iteration around contextual usefulness, speed and respectful interaction. We retained the awkward evidence—that some participants might rather ask a person or use a computer—because it challenged the necessity of the robot rather than simply confirming our idea.
+Our key shift was from asking *"Can BMO define this phrase?"* to asking *"Can BMO help people maintain shared understanding without breaking the flow of communication?"* This framed the next iteration around contextual usefulness, speed and respectful interaction. We retained the awkward evidence, that some participants might rather ask a person or use a computer, because it challenged the necessity of the robot rather than simply confirming our idea.
 
-**Evidence:** [Prototype-test synthesis, including feedback attributed to Tom](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md) · [Round 1 privacy and discretion findings](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) · [Round 2 contextual accuracy findings](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround2.md).
+**Evidence:** [Stand-up Week 9 deck](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evidence/Stand-up%20Week%209%20DECO3500.pdf) · [Prototype-test synthesis, including feedback attributed to Tom](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md) · [Round 1 privacy and discretion findings](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) · [Round 2 contextual accuracy findings](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround2.md)
 
 ---
 
@@ -290,21 +327,27 @@ Our key shift was from asking *“Can BMO define this phrase?”* to asking *“
 
 We shifted our priority away from making the standalone Figma learning app the final deliverable and concentrated on the **physical BMO prototype and its on-device interaction**. This did not mean the app's vocabulary ideas were wasted; they clarified the kind of language content BMO should explain. What changed was the **timing and form of assistance**: support integrated into a shared situation rather than a separate learning session requiring sustained attention.
 
-The team worked through physical prototyping and interface questions, including screen visibility, how a person addresses BMO, and how the device might communicate a short answer. The later turquoise cardboard construction, screen placement and decorative details documented in our prototype photographs make the change in physical identity visible. **The precise date of the photographed build should be checked before using it as definitive Week 10 meeting evidence.**
+![Prototype 2 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype2_Sketch.png)
 
-![Refined turquoise physical BMO, screen not yet displaying an explanation](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype3_Cropped.png?raw=true)
+*Figure 10. The Prototype 2 sketch, working through screen placement, body proportions and how the robot would be moved.*
 
-*Figure 4. Team photograph of the refined turquoise BMO body, integrated screen and colourful appendages. This illustrates the physical-design iteration; it is not evidence of autonomous language processing.*
+The team worked through physical prototyping and interface questions, including screen visibility, how a person addresses BMO, and how the device might communicate a short answer. The second build kept the wheeled base and added a string handle so it could be pulled by hand, but weight and stability were a problem from the start.
+
+| | | |
+| --- | --- | --- |
+| ![Prototype 2 from the front with no screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype2_FrontNoScreen.png) | ![Prototype 2 from the left side](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype2_SideLeft.png) | ![Prototype 2 with the pull string attached](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype2_WithString.jpeg) |
+
+*Figure 11. Prototype 2 from three angles. Left: the body with the screen removed, showing the internal structure. Centre: the side profile and wheeled base. Right: the string handle used to move it by hand, which was mobile in principle but awkward in practice.*
 
 ### Designing for psychological safety
 
-The [interview syntheses](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) report that some newcomers hesitate to ask repeated questions because they fear appearing less capable. **That concern comes from our interviews, not proof from the Week 7 readings that a friendly robot will resolve anxiety.** We therefore explored a rounded, colourful design and a simple friendly face to make BMO look more inviting than an overtly formal workplace device. This is a **design hypothesis**—not a measured reduction in anxiety. We would need user evaluation to determine whether it feels reassuring, distracting or overly conspicuous in different workplaces.
+The [interview syntheses](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) report that some newcomers hesitate to ask repeated questions because they fear appearing less capable. **That concern comes from our interviews, not proof from the Week 7 readings that a friendly robot will resolve anxiety.** We therefore explored a rounded, colourful design and a simple friendly face to make BMO look more inviting than an overtly formal workplace device. This is a **design hypothesis**, not a measured reduction in anxiety. We would need user evaluation to determine whether it feels reassuring, distracting or overly conspicuous in different workplaces.
 
 ### Decision and reflection
 
 The priority became *low-effort interaction and a calm, readable explanation*. We also recognised a tension: making BMO cute and noticeable could normalise its use, but drawing attention to a person using it could undermine discretion. Future testing should therefore study BMO in realistic social settings and offer quieter methods of access where appropriate.
 
-**Evidence:** [BMO physical prototype photographs](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · [Interview discussion of workplace embarrassment](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md).
+**Evidence:** [BMO physical prototype photographs](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · [Interview discussion of workplace embarrassment](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md)
 
 ---
 
@@ -312,13 +355,27 @@ The priority became *low-effort interaction and a calm, readable explanation*. W
 
 **Design question:** Can a visitor understand the workplace problem, our design reasoning and the physical interaction within a short demonstration?
 
+### The final build
+
+Prototype 3 resolved what Prototype 2 had exposed. We removed the wheels, halved the size and moved to a desk-sized body that a person carries rather than pulls. The sketch below records the decisions: an animated face on the screen, a line of text showing the term most recently asked about, arms and legs made from puffs, and a yarn handle on top.
+
+![Prototype 3 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype3_Sketch.png)
+
+*Figure 12. The Prototype 3 sketch. The wheels are gone and the body is smaller, both in response to participants saying they would use it more if it were less conspicuous.*
+
+| | |
+| --- | --- |
+| ![Prototype 3 with no screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype3_WithNoScreen.jpeg) | ![Prototype 3 with the screen face, front view](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype3_WithScreenFaceFront.png) |
+
+*Figure 13. Left: the painted body before the screen went in. Right: the finished robot with its face displayed.*
+
 ### Activities and presentation decisions
 
 In preparation for the Week 12 tradeshow, we developed **BMO poster materials**, a short explanation of the concept and a demonstration focused on the robot. The Week 11 class teaching specifically cautioned against both **text-heavy academic posters** and **beautiful but purely promotional posters**. We aimed instead to present the need for help with corporate jargon, the physical solution and the evidence behind it, while keeping the actual interaction visually prominent.
 
 ![Team 05 BMO poster](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/tradeshow/DECO3500%20Team%2005%20BMO%20Poster%201.png)
 
-*Figure 5. One of our BMO poster designs. The page: [[Posters]] contains both versions.*
+*Figure 14. One of our BMO poster designs. The page [[Posters]] contains both versions.*
 
 Our presentation concept focused on a simple workplace scenario: one coworker uses unfamiliar jargon, the newcomer seeks a plain-language explanation, and the people then confirm the intended action. This emphasises the **social outcome** rather than suggesting that a standalone vocabulary score or a cute robot face is sufficient to demonstrate success.
 
@@ -326,7 +383,7 @@ Our presentation concept focused on a simple workplace scenario: one coworker us
 
 We prepared to describe clearly which elements were **working in the demonstration** (such as the physical robot and speech-based explanation), which were **simulated or supported by existing services**, and which were **future goals** (such as robust contextual listening or recaps). Transparency was important because an impressive physical exhibition could otherwise imply much more technical autonomy than was established.
 
-**Evidence:** [Tradeshow posters](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) · [BMO prototype images](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype).
+**Evidence:** [Tradeshow posters](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) · [BMO prototype images](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype)
 
 ---
 
@@ -336,20 +393,22 @@ We prepared to describe clearly which elements were **working in the demonstrati
 
 ### What we exhibited
 
-The **Week 12 tradeshow** brought together our physical turquoise BMO robot, its friendly screen face, voice-based explanation demonstration and our presentation posters. Visitors could encounter the concept as a tangible workplace companion rather than only an app mock-up. The photo below shows the exhibit with its screen turned on and poster materials behind it.
+The **Week 12 tradeshow** brought together our physical BMO robot, its friendly screen face, voice-based explanation demonstration and our presentation posters. Visitors could encounter the concept as a tangible workplace companion rather than only an app mock-up.
 
-![BMO during Week 12 tradeshow with smiling screen](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype3_Cropped.png?raw=true)
+| | |
+| --- | --- |
+| ![BMO at the tradeshow with its screen face](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype3_Cropped.png) | ![BMO from the side at the tradeshow](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype3_WithScreenFaceSide.png) |
 
-*Figure 6. Team-provided photo of BMO at the Week 12 tradeshow. The friendly screen face and physical display support the intended approachable identity; the image does not demonstrate speech-recognition accuracy.*
+*Figure 15. BMO at the Week 12 tradeshow. The friendly screen face and desk-sized body support the intended approachable identity, though the images do not demonstrate speech-recognition accuracy.*
 
 ### Feedback from tutors and visitors
 
 The following are **qualitative points reported by our team after conversations at the tradeshow**. They are not presented as quantified findings or verbatim participant quotations.
 
-| Feedback / discussion | Why it matters | Future design opportunity — **not implemented** |
+| Feedback / discussion | Why it matters | Future design opportunity, **not implemented** |
 | --- | --- | --- |
-| **Speaking aloud may interrupt a meeting** | A public spoken explanation could disrupt turn-taking or expose who needed help. | **Private audio mode:** individual user whispers a request into an earpiece/headset and hears the response privately; compare this against shared use. |
-| **Spoken answers need another accessible channel** | Noise, auditory access needs and fast responses can make speech alone inadequate. | **Subtitles / text captions** on BMO's screen accompanying spoken explanations. |
+| **Speaking aloud may interrupt a meeting** | A public spoken explanation could disrupt turn-taking or expose who needed help. | **Private audio mode:** individual user whispers a request into an earpiece or headset and hears the response privately; compare this against shared use. |
+| **Spoken answers need another accessible channel** | Noise, auditory access needs and fast responses can make speech alone inadequate. | **Subtitles or text captions** on BMO's screen accompanying spoken explanations. |
 | **English-only interaction limits inclusion** | A newcomer may understand complex ideas best in another language. | **Multilingual input and response**, with careful testing of jargon and cultural nuance. |
 | **BMO could support group onboarding too** | New workers learn local vocabulary socially, not only as individuals. | Investigate a **facilitator mode** for introductions, group icebreakers and ESL-friendly onboarding activities. |
 
@@ -361,11 +420,11 @@ Our earlier pivot was reinforced by a further trade-off. Moving away from the ph
 
 The suggestion to add captions likewise broadened the scope of accessibility beyond language ability. Even with simple explanations, people may need to **read**, **hear**, **repeat** or **verify** information in different ways. A single interaction channel is unlikely to be appropriate for every workplace.
 
-### Final reflection / next-step evaluation
+### Final reflection and next-step evaluation
 
-Due to time constraints and noise of the tradeshow, we did not do measured testing and recording of BMO's proposed effects. In the future if we ever do another evaluation we would stage a short, realistic briefing with a newcomer and coworker, compare public audio against more private assistance, and observe interruptions, time away from conversation, successful clarification and return to the human task. We would also test caption usefulness, multilingual explanations and if BMO's cute appearance actually reduces discomfort.
+Due to time constraints and noise of the tradeshow, we did not do measured testing and recording of BMO's proposed effects. In the future if we ever do another evaluation we would stage a short, realistic briefing with a newcomer and coworker, compare public audio against more private assistance, and observe interruptions, time away from conversation, successful clarification and return to the human task. We would also test caption usefulness, multilingual explanations and whether BMO's cute appearance actually reduces discomfort.
 
-**Evidence:** [Tradeshow posters and materials](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) · [BMO prototype photos](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · Team-reported Week 12 discussions with tutors and visitors.
+**Evidence:** [Tradeshow posters and materials](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) · [BMO prototype photos](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · Team-reported Week 12 discussions with tutors and visitors
 
 ---
 
@@ -384,11 +443,50 @@ Due to time constraints and noise of the tradeshow, we did not do measured testi
 
 The repository contains artefacts for the Week 8 Figma designs, physical prototype evolution, interview syntheses, early evaluation and tradeshow posters. The Figma link and the three team-provided photographs supplement that trail. These sources do not establish detailed attendance and ownership at each weekly meeting, reliable speech-recognition performance, working automatic listening/recap functions, a statistically meaningful sample, or measurable tradeshow impact. Original research notes should be checked for consent and anonymisation before any identifiable material is publicly distributed.
 
+---
+
+## How the design changed: the sketches
+
+| | | |
+| --- | --- | --- |
+| ![Prototype 1 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype1_Sketch.jpg) | ![Prototype 2 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype2_Sketch.png) | ![Prototype 3 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype3_Sketch.png) |
+| **Prototype 1**, Week 8 | **Prototype 2**, Week 10 | **Prototype 3**, Weeks 11 and 12 |
+
+*Figure 16. Three sketches, three stages of the same idea.*
+
+Prototype 1 was a tall trolley on wheels, designed so the robot could be brought to whoever needed it. Prototype 2 kept that logic but made the screen and body proportions explicit, and in doing so showed how much of the design was being spent on moving something heavy. Prototype 3 abandoned mobility by wheel entirely and shrank the body to desk size, which was the single change our testing most clearly asked for.
+
+## How the design changed: the physical builds
+
+| | | |
+| --- | --- | --- |
+| ![Prototype 1 build](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype1_Full.jpeg) | ![Prototype 2 build](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype2_Right.png) | ![Prototype 3 build](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype3_WithScreen.jpeg) |
+| **Prototype 1**, Week 8 | **Prototype 2**, Week 10 | **Prototype 3**, Weeks 11 and 12 |
+
+*Figure 17. The same progression in cardboard.*
+
+Prototype 1 was bare cardboard with a tablet pushed into a slot, built fast enough to test at the Week 8 exhibit. Prototype 2 refined the structure and added the wheeled base and string, which is where the weight and stability problems became obvious. Prototype 3 is painted, roughly half the size, and has no wheels at all. The shrinking across these three images is the clearest record of our research changing the build.
+
+---
+
 ## Research, theory and project sources
 
-**Primary/team materials:** [Figma app](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0) · [Round 1 interview synthesis](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) · [Round 2 interview synthesis](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround2.md) · [Prototype feedback](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md) · [Figma exports](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/figma) · [Physical prototypes](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · [Tradeshow](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow).
+### Project artefacts
 
-**Relevant course readings:**
+| Source | What it holds | Link |
+| --- | --- | --- |
+| Physical prototypes | All sketches and photographs of Prototypes 1 to 3 | [/prototype](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) |
+| Design process artefacts | Week 2 domain selection, Week 4 interview questions, Week 5 design proposal | [/design/process](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/process) |
+| Low-fidelity app sketches | Paper sketches of the app before the Figma build | [/design/low-fidelity](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/low-fidelity) |
+| Figma app | Interactive prototype and exported screens | [Figma Make prototype](https://www.figma.com/make/4cYE3d1leQFpmXht1OIT3T/Create-app-interface?p=f&t=9rGGHJmfjgRlRXkB-0) · [/design/figma](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/figma) |
+| Week 9 stand-up deck | The formative progress presentation | [Stand-up Week 9](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evidence/Stand-up%20Week%209%20DECO3500.pdf) |
+| Peer feedback | Comments received on our presentations | [Feedback archive](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/feedback%20from%20week%209%20standup) |
+| Interview Round 1 | Six participants, newcomers and supporters | [interviewround1.md](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) |
+| Interview Round 2 | Three participants, coworkers and a supervisor | [interviewround2.md](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround2.md) |
+| Prototype evaluation | Week 8 test sessions and findings | [Prototype overview](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/evaluation/prototype-2/Protoype_Overview.md) |
+| Tradeshow materials | Posters and promotional media | [/tradeshow](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) |
+
+### Relevant course readings
 
 - Grudin, J. (1994). *Groupware and social dynamics: Eight challenges for developers*. *Communications of the ACM, 37*(1), 92–105. https://doi.org/10.1145/175222.175230
 - Hollan, J., & Stornetta, S. (1992). *Beyond being there*. *Proceedings of CHI '92*, 119–125. https://doi.org/10.1145/142750.142769
