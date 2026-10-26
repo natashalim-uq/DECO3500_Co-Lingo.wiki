@@ -230,9 +230,9 @@ The suggestion to add captions likewise broadened the scope of accessibility bey
 
 ### Final reflection / next-step evaluation
 
-The tradeshow did **not** establish measured improvements in worker confidence or comprehension. Our next evaluation should stage a short, realistic briefing with a newcomer and coworker, compare public audio against more private assistance, and observe **interruptions, time away from conversation, successful clarification and return to the human task**. We would also test caption usefulness, multilingual explanations and whether an inviting appearance actually reduces discomfort.
+Due to time constraints and noise of the tradeshow, we did not do measured testing and recording of BMO's proposed effects. In the future if we ever do another evaluation we would stage a short, realistic briefing with a newcomer and coworker, compare public audio against more private assistance, and observe interruptions, time away from conversation, successful clarification and return to the human task. We would also test caption usefulness, multilingual explanations and if BMO's cute appearance actually reduces discomfort.
 
-**Evidence:** [Tradeshow posters and materials](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) · [BMO prototype photos](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · Team-reported Week 12 discussions with tutors and visitors (not yet archived as anonymised evaluation notes).
+**Evidence:** [Tradeshow posters and materials](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) · [BMO prototype photos](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/prototype) · Team-reported Week 12 discussions with tutors and visitors.
 
 ---
 
@@ -249,7 +249,7 @@ The tradeshow did **not** establish measured improvements in worker confidence o
 
 ## What our documentation can and cannot establish
 
-The repository contains artefacts for the Week 8 Figma designs, physical prototype evolution, interview syntheses, early evaluation and tradeshow posters. The Figma link and the three team-provided photographs supplement that trail. **These sources do not establish** detailed attendance and ownership at each weekly meeting, reliable speech-recognition performance, working automatic listening/recap functions, a statistically meaningful sample, or measurable tradeshow impact. Original research notes should be checked for consent and anonymisation before any identifiable material is publicly distributed.
+The repository contains artefacts for the Week 8 Figma designs, physical prototype evolution, interview syntheses, early evaluation and tradeshow posters. The Figma link and the three team-provided photographs supplement that trail. These sources do not establish detailed attendance and ownership at each weekly meeting, reliable speech-recognition performance, working automatic listening/recap functions, a statistically meaningful sample, or measurable tradeshow impact. Original research notes should be checked for consent and anonymisation before any identifiable material is publicly distributed.
 
 ## Research, theory and project sources
 
@@ -261,5 +261,3 @@ The repository contains artefacts for the Week 8 Figma designs, physical prototy
 - Hollan, J., & Stornetta, S. (1992). *Beyond being there*. *Proceedings of CHI '92*, 119–125. https://doi.org/10.1145/142750.142769
 - Houde, S., & Hill, C. (1997). *What do prototypes prototype?* In *Handbook of Human-Computer Interaction* (pp. 367–381). https://creativetech.mat.ucsb.edu/readings/Prototypes_prototype.pdf
 - Greenberg, S., Fitzpatrick, G., Gutwin, C., & Kaplan, S. (2000). *Adapting the Locales Framework for heuristic evaluation of groupware*. *Australasian Journal of Information Systems, 7*(2). https://aisel.aisnet.org/ajis/vol7/iss2/13/
-
-> **Wiki image note:** Figures 3, 4 and 6 use team-supplied photos stored under `wiki-import/assets/` in the accompanying ZIP package. **Upload those three image files into the main repository at exactly those paths before pasting this text into the GitHub Wiki**, or replace the image URLs with the URLs generated when you upload images through the Wiki editor. Other screenshots already come from your main repository.
