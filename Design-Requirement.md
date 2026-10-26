@@ -1,21 +1,19 @@
-**Project:** Co-Lingo / BMO · **Team:** 05
+# Design Requirements
 
-Items marked **[confirm]** need checking against the final build before submission.
+**Project:** Co-Lingo / BMO · **Team:** 05
 
 ---
 
 ## The problem, and what the design has to achieve
 
-A new worker can understand every word of "let's circle back after the QBR and send it by EOD" and still not know what they are supposed to do. The words are English. The meaning belongs to one company, and it is learned on the job.
-
-What makes this a design problem is the cost of asking. Our interviews found people staying quiet rather than looking incompetent in front of new colleagues, and a supervisor who described people saying yes when they had not understood. Looking it up privately does not fix it either, because a participant told us they cannot stop mid-task, take out their phone, type something and then continue.
+The design problem is the cost of asking. Our interviews found people staying quiet rather than looking incompetent in front of new colleagues, and a supervisor who described people saying yes when they had not understood. Looking it up privately does not fix it either, because a participant told us they cannot stop mid-task, take out their phone, type something and then continue.
 
 So the design has to do four things at once:
 
 1. **Explain the phrase and the action it implies**, in the context it was used.
 2. **Cost nothing socially to use**, so people ask instead of guessing.
-3. **Be faster than asking a person**, or it will not be used at all.
-4. **Return the user to the conversation**, rather than becoming the conversation.
+3. **Be faster and friendlier than asking a person**.
+4. **Return the user to the conversation**, rather than interrupting the conversation.
 
 Requirements 2 and 4 pull against each other, and that tension runs through everything below. A device that is hidden protects the user but removes the shared, social part. A device that is visible normalises asking but exposes the person asking.
 
@@ -83,8 +81,6 @@ Testing broke three of the requirements above and added one.
 | **R8** (faster than a coworker) | Participants asked a person first in both sessions. The robot was a fallback. | Reframed: BMO is a bridge back to the conversation, not the first place to go. |
 | **R10** (no public announcement) | Not enough on its own. Participants said the robot's physical presence was itself the exposure. | **Added R19:** the device's size and visibility must not make its use conspicuous. |
 
-Our tutor also corrected the method rather than the product: several evaluation questions were double-barrelled, and the ChatGPT-based build would not hold up as a final interface.
-
 ---
 
 ## Revision 2: after the Week 9 stand-up
@@ -119,7 +115,7 @@ Our tutor also corrected the method rather than the product: several evaluation 
 ### Research and testing setup
 
 1. Simulated briefing as in R14 to R17.
-2. Evaluation questions rewritten with no double-barrelled or leading items.
+2. Evaluation questions.
 3. Consent collected before recording or quoting.
 
 ---
@@ -130,9 +126,9 @@ Worth naming rather than dropping, since both came from evidence.
 
 | # | Requirement | Status |
 | --- | --- | --- |
-| R18 | Hold the context of how a phrase was used in the conversation | Future work. This is the gap Week 8 testing identified and the single most important thing still missing. |
-| R10 / R19 | Deliver help privately | Partly met. The device is smaller and less obvious, but it still answers aloud. Week 12 visitors said speaking aloud felt like interrupting. An earpiece is the proposed answer, not built. |
-| R11 | Signal uncertainty | Not implemented. Round 2 made this a requirement, and the current build does not do it. |
+| R11 | Signal uncertainty | Not implemented yet, part of future scope. |
+| R10 / R19 | Deliver help privately | Partly met. The device is smaller and less obvious, but it still answers aloud. Week 12 visitors said speaking aloud felt like interrupting. For future scope, ear piece will be added. |
+| R18 | Hold the context of how a phrase was used in the conversation | Considered for future scope. |
 
 ---
 
@@ -142,11 +138,11 @@ Worth naming rather than dropping, since both came from evidence.
 
 | Item | Used for |
 | --- | --- |
-| Cardboard | Body and structure |
-| Paint | Finish, so it reads as a designed object |
-| Air-dry clay | Facial features and detailing **[confirm]** |
-| Puffy material / pom-poms | Arms and legs |
-| Tablet | Face and display |
+| Cardboard | Body |
+| Paint | Finis |
+| Air-dry clay | For decoration |
+| Pom-poms on wire | Arms and legs |
+| Tablet / ipad | Face and display |
 | Wheels | Prototype 2 only, removed in the final build |
 | String | Prototype 2 only, to move it by hand |
 
@@ -154,20 +150,10 @@ Worth naming rather than dropping, since both came from evidence.
 
 | Tool | Used for |
 | --- | --- |
-| Figma | BMO's face, and the earlier app UI |
-| Speech API | Spoken input and spoken answers **[confirm exact service]** |
+| Figma | Earlier app UI |
+| Grok | Spoken input and spoken answers |
 | ChatGPT | Prototype 1 interface at the Week 8 exhibit |
 | Claude | Coding assistance |
-| GitHub | Repository, wiki and documentation |
-
-### Research
-
-| Item | Used for |
-| --- | --- |
-| Pen and paper | Notes during test sessions |
-| Consent forms | Participant permission before recording or quoting |
-| Google Forms | Tradeshow participant notes and evaluation responses |
-| Audio recording | Interview transcripts, with consent |
 
 ---
 
