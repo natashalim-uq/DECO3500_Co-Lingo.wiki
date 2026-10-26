@@ -1,5 +1,3 @@
-# Design Requirements
-
 **Project:** Co-Lingo / BMO · **Team:** 05
 
 ---
