@@ -8,13 +8,16 @@
 **Related Wiki pages:** [[Design-Process-Overview]] · [[Ethical-Considerations]]  
 **Project repository:** [DECO3500_Co-Lingo](https://github.com/natashalim-uq/DECO3500_Co-Lingo)
 
-> **Reading this journal:** Weeks **1–6 are ....... Weeks **7–12** record our development of a Figma corporate-vocabulary app, our experience with a cardboard/ChatGPT prototype, the decision to focus on a physical BMO companion, and the Week 12 tradeshow. Our primary evidence includes interview syntheses and prototype-test notes. We distinguish **what was made**, **what participants suggested**, and **what remains a future concept**.
 
 ## Project timeline at a glance
 
 | Week | Main activity or turning point | Key output |
 | --- | --- | --- |
-| 1–6 | **Reserved for team completion** | Earlier research, exploration, domain pivot and design history to be added |
+| 2 | Team formation and domain selection: smart dressing with AI for music events | Domain research, first ACM papers, Time-Space Matrix mapping |
+| 3 | Tutor feedback that the concept was not social, followed by the decision to pivot | Alternative concepts, and the move to language learning for work proficiency |
+| 4 | Brainstorming in the new domain and narrowing to corporate jargon | Criteria mapping, first interview questions, tutor feedback on the robot's role |
+| 5 | **Design proposal presentation** | Proposal, plan of work and methods, peer feedback |
+| 6 | Writing the interview guides and running Round 1 | Two guides, six participants, transcripts |
 | 7 | Refine the workplace-language problem and explore social implications | Research-led evaluation questions |
 | 8 | Build corporate-vocabulary **Figma app** and early **cardboard BMO + ChatGPT** demonstration | Two different approaches to test the same problem |
 | 9 | Interpret interview and prototype feedback; reflect on the design stand-up | Evidence for shifting from learning sessions to in-the-moment support |
@@ -24,43 +27,178 @@
 
 ---
 
-## Week 2 — [Team to complete]
-- **Focus / design question:** [Add]
-- **Activities and artefacts:** [Add]
-- **Research or tutor feedback:** [Add]
-- **Decision and rationale:** [Add]
-- **Reflection / next step:** [Add]
+## Week 2 — Choosing a domain and finding out what the brief actually asked for
 
-## Week 3 — [Team to complete]
-- **Focus / design question:** [Add]
-- **Activities and artefacts:** [Add]
-- **Research or tutor feedback:** [Add]
-- **Decision and rationale:** [Add]
-- **Reflection / next step:** [Add]
+**Design question:** What domain do all five of us want to spend a semester on, and what does the course mean by social and mobile?
 
-## Week 4 — [Team to complete]
-- **Focus / design question:** [Add]
-- **Activities and artefacts:** [Add]
-- **Research or tutor feedback:** [Add]
-- **Decision and rationale:** [Add]
-- **Reflection / next step:** [Add]
+### Activities and evidence
 
-## Week 5 — [Team to complete]
-- **Focus / design question:** [Add]
-- **Activities and artefacts:** [Add]
-- **Research or tutor feedback:** [Add]
-- **Decision and rationale:** [Add]
-- **Reflection / next step:** [Add]
+We formed the team and ranked the domain list together, weighing which options the whole group was interested in rather than going with a single person's preference. Our first choice was **Smart Dressing with Artificial Intelligence for Music Events**, picked because fashion was something all of us had some interest in.
 
-## Week 6 — [Team to complete]
-- **Focus / design question:** [Add]
-- **Activities and artefacts:** [Add]
-- **Research or tutor feedback:** [Add]
-- **Decision and rationale:** [Add]
-- **Reflection / next step:** [Add]
+Each of us then worked through the individual Blackboard activity, which set the pattern for how we researched for the rest of the semester. We read the proposal brief to work out what had to exist by Week 5, found two ACM Digital Library papers each, pulled design implications from them, placed our domain on the Time-Space Matrix, identified the human values involved and sketched the methods we would use to investigate the domain. We searched the library directly rather than following links out of AI summaries, which the activity specifically warned against.
+
+One of the papers we brought back was [Generative AI in Fashion: Overview](https://dl.acm.org/doi/10.1145/3718098). Our early concepts came out of that reading: a music festival angle, AI-assisted smart dressing, and a social app where people post an outfit and tag the shops each item came from so others can follow and react.
+
+![Our first domain, smart dressing with AI for music events](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/process/Week2_Domain.png)
+
+*Figure 1. Our Week 2 domain selection.*
+
+### What we learned
+
+The Time-Space Matrix was the first thing that made us uneasy. Our concepts sat comfortably in the mobile column, since dressing for an event is tied to a place and a moment, but we struggled to put anything meaningful in the social column. At this point we assumed that was something we could fix later with features.
+
+### Decision and reflection
+
+We committed to the fashion domain and planned to develop the shortlist-and-vote concept further. Our next step was to bring it to the tutor for a check on whether it met the course definitions.
+
+**Evidence:** Week 2 research document · [Generative AI in Fashion: Overview](https://dl.acm.org/doi/10.1145/3718098)
 
 ---
 
+## Week 3 — The idea was not social, and we could not fix it
+
+**Design question:** Can our smart dressing concept be made genuinely collaborative, or is the problem deeper than the feature set?
+
+### Activities and feedback
+
+We took the concept to the tutor: for a given event, AI shortlists clothes that suit it, each user picks a section of the outfit to style, the parts combine into one look, and people vote on their favourites. The tutor's response was that this was **mobile but not social**. Voting on a finished outfit is not collaboration. Awareness, coordination, articulation work and mutual learning were all absent, because nobody had to negotiate anything with anyone.
+
+The tutor offered a fix: divide an outfit into parts, with one person choosing the head item, another the top, another the shoes and so on, so a single outfit is built collectively. That would have been genuinely collaborative. The problem was that we wanted the experience to work at scale for concerts, and coordinating that across a large audience and a performer did not hold together.
+
+We spent the rest of the week generating alternatives, including a session with Claude Sonnet 5 where we gave it the course's own definitions of social and mobile and asked for concepts that met them.
+
+> **AI use disclosure.** Claude Sonnet 5, 18 August 2026, used for idea generation during concept development. We supplied the course definitions and our tutor's critique, and evaluated the returned concepts ourselves against the same criteria.
+
+That produced five directions: group coordination for a shared event, AI-brokered wardrobe borrowing between nearby people, mentor and mentee co-styling, synchronous shared getting-ready sessions, and a group planning app covering availability, dress code and bill splitting.
+
+### What we learned
+
+Some of those concepts did satisfy the social criteria on paper. What none of them fixed was the thing underneath, which was that we had no evidence anyone needed the product. We could keep generating ideas that ticked boxes, but we were designing from a domain we liked rather than from a problem we had found. Searching for more fashion research was not producing anything about how people interact with each other either, only about AI pipelines and consumer behaviour.
+
+### Decision and reflection
+
+Over the weekend before Week 4 we met as a group and agreed to pivot. We went back to the domain list and took our second preference, **#13 Language Learning for Work Proficiency**, planning to brainstorm it in class and get a tutor check early rather than developing it alone for weeks as we had with fashion.
+
+**Evidence:** Tutor feedback, Week 3 studio · Team meeting notes, pre-Week 4 · [Fashion research plan](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/design/early-concepts)
+
+---
+
+## Week 4 — A new domain, and the question of who the technology is actually for
+
+**Design question:** Within language learning for work, what specific problem is worth designing for, and who should the technology support?
+
+### Activities and evidence
+
+We brainstormed in class, again using AI alongside our own ideas, and came out with five concepts: real-time phrase coaching triggered by calendar and location, a buddy system pairing a learner with a fluent colleague for short practice moments, shared workplace situation simulations for cohorts of new hires, a team glossary built from the jargon a team actually uses, and location-triggered practice prompts between coworkers who sit near each other.
+
+Two pieces of research pulled us toward a narrower problem. [Bachman and Clark (1987)](https://journals.sagepub.com/doi/abs/10.1177/0002716287490001003) argue that language proficiency is multidimensional and that a test score does not capture someone's ability to communicate in a real situation. That gave us the pain point we kept returning to: my test score does not represent how well I can communicate. Separately, a [thesis on onboarding practices for cross-cultural employees](https://www.theseus.fi/bitstream/handle/10024/899433/Onboarding_Practices_for_Cross.pdf?sequence=1) found that standard onboarding is not effective for workers from different cultural backgrounds, and recommended mentorship and buddy systems as the fix.
+
+We also read the [HRI 2025 robot language learning replication study](https://dl.acm.org/doi/10.5555/3721488.3721612), where learners taught by a humanoid robot showed significant gains in emotional engagement, cognitive engagement and intrinsic motivation while the teacher-led control group showed none. The mechanism the authors credit is non-judgmental feedback that removes the fear of answering incorrectly. That principle, rather than the dyslexia context of the study, is what carried over to our thinking.
+
+What settled the direction was our own experience. Several of us had encountered how much jargon a workplace runs on, particularly in consulting, and how little of it anyone explains. If we found it hard, someone working in a second language would find it harder. Our secondary research backed that up: there is very little support designed for ESL workers trying to integrate into a workplace.
+
+We tested the concept against the course criteria before committing:
+
+| Criterion | How the concept uses it |
+| --- | --- |
+| Articulation work | Both people have to explain and negotiate what a phrase means here |
+| Conversation | Support sits inside a real exchange rather than replacing it |
+| Interaction | Two-way between newcomer and coworker |
+| Mutual learning | The coworker learns how to explain, the newcomer learns the phrase |
+| Context-specific | Tied to the meeting or handover happening now |
+| Context-aware | Meaning depends on the situation the phrase was said in |
+| Location-aware | The workplace is where the language is used |
+
+Target users at this point were graduates and international students. We then drafted our first interview questions on Miro.
+
+![Our interview questions drafted on Miro](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/process/Week4_InterviewQuestions.png)
+
+*Figure 2. Week 4 interview question drafting.*
+
+### Tutor feedback
+
+The feedback changed how we thought about the robot's role rather than the domain. The tutor pushed us to be clear about what the technology adds and what it takes away: what does it do specifically, who is it supporting, and what is it teaching. The alternative framing offered was that the **coworker**, not the learner, could be the target. The robot would support the person doing the teaching by suggesting phrases and ways of explaining, rather than supporting the learner directly. There was also a reminder that the device would be owned by the workplace, which carries its own implications.
+
+The second studio added direction on the research itself: keep searching the ACM library, look at socioconstructivism, keep the problem broad for now, document the fashion to language iteration rather than hiding it, include the potential solution as a concept, and propose more than one solution.
+
+### What we learned
+
+Framing a tool as supporting the learner puts the learner in a deficit position. Framing it as supporting the coworker changes who is being helped and what the interaction looks like. We did not resolve this in Week 4, and the tension between the two framings stayed with the project.
+
+### Decision and reflection
+
+We committed to a corporate jargon assistant for workplace onboarding and began preparing the Week 5 proposal. Our next step was to put both the robot-only and robot-plus-app framings in front of real people rather than arguing about them internally.
+
+**Evidence:** [Bachman and Clark (1987)](https://journals.sagepub.com/doi/abs/10.1177/0002716287490001003) · [HRI 2025 robot language learning study](https://dl.acm.org/doi/10.5555/3721488.3721612) · [Cross-cultural onboarding thesis](https://www.theseus.fi/bitstream/handle/10024/899433/Onboarding_Practices_for_Cross.pdf?sequence=1) · Week 4 Miro board
+
+---
+
+## Week 5 — The design proposal
+
+**Design question:** Can we state the problem, the evidence and a plan of work clearly enough for people outside the team to challenge it properly?
+
+### What we presented
+
+We delivered our design proposal covering the domain statement, the problem space and its supporting research, the three concepts we had explored, our design opportunities, target audiences and a plan of work.
+
+The plan of work was built around what we knew against what we did not. We knew from the HRI study that non-judgmental, robot-based practice drives more engagement than teacher-led instruction, particularly for people afraid of making mistakes. We knew rehearsed fluency tends to collapse under real social pressure, and that buddy pairing reduces onboarding friction. What we did not know was whether any of this held in a workplace, whether robot-plus-app beat robot alone, whether our nudges would read as helpful or intrusive, and where support turns into a crutch.
+
+The method sequence we proposed was interviews with two linked groups, then a concept validation session comparing the robot-only and robot-plus-app framings, then a Wizard of Oz test of the core mechanic by manually sending a phrase suggestion five minutes before a meeting, then a proof of concept building the core interaction and simulating the rest.
+
+| | | |
+| --- | --- | --- |
+| ![Proposal slide 1](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/process/Co-Lingo_DesignProposal%20Week%205%201%20of%205.png) | ![Proposal slide 2](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/process/Co-Lingo_DesignProposal%20Week%205%202%20of%205.png) | ![Proposal slide 3](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/process/Co-Lingo_DesignProposal%20Week%205%203%20of%205.png) |
+| ![Proposal slide 4](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/process/Co-Lingo_DesignProposal%20Week%205%204%20of%205.png) | ![Proposal slide 5](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/design/process/Co-Lingo_DesignProposal%20Week%205%205%20of%205.png) | |
+
+*Figure 3. Our Week 5 design proposal.*
+
+### Peer feedback
+
+The most frequent comment, raised by at least four separate groups, was a question we could not answer cleanly: are you helping people learn a language, or helping people communicate at work? Several groups also asked us to narrow the audience, and one asked whether we had access to that audience at all, given how specific new ESL employees are. Two groups asked how smart dressing related to the current problem space, which told us the pivot was visible and needed explaining rather than glossing over.
+
+Three pieces of feedback went further than scope. One group asked how we would support workers who need help but do not want coworkers to know they are struggling. Another pointed out that our mutual learning claim looked one-sided, since the lower-proficiency person mainly receives help, and suggested designing so both people benefit. A third challenged the premise directly: jargon is learned firsthand, it is not always necessary, and native speakers who are new to an industry do not know it either. Others suggested alternative investigation methods such as workplace observation and self-rating before, during and after work, and warned that AI can be wrong or misleading with language.
+
+### What we learned
+
+Taken together, the feedback did three things to the project. The learn-a-language versus communicate-at-work question became the thing we had to resolve before anything else, and resolving it toward communication is what eventually narrowed us to jargon. The challenge that native speakers also struggle with jargon initially felt like an objection, but it turned out to strengthen the concept: it meant we could frame the tool around newcomers generally rather than ESL workers specifically, which removes the stigma problem a later interview participant raised independently. The question about people who do not want colleagues to know they are struggling went straight into our interview guide, and privacy and discretion stayed a requirement from that point to the final build.
+
+### Decision and reflection
+
+We kept the domain and narrowed the framing toward workplace communication. The next step was to stop reasoning about what users might want and ask them.
+
+**Evidence:** [Week 5 design proposal](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/docs) · Peer feedback forms, Week 5
+
+---
+
+## Week 6 — Writing the interview guides and running Round 1
+
+**Design question:** What do people in this situation actually experience, and what would they want from a device like this?
+
+### Designing the instrument
+
+Before interviewing anyone we wrote two separate guides, because the Week 4 tutor feedback about who the technology supports meant we needed both sides of the interaction.
+
+The first guide was for **coworkers supporting a colleague with limited language proficiency**, covering how they currently explain things, how much extra time it takes, whether the communication load falls unevenly on one or two people, and what successful inclusion would look like in a team meeting. The second was for **employees using English as an additional language**, covering who they turn to, whether they have avoided asking for help and why, what asking feels like one-on-one versus in a group, and whether they have felt they were slowing the group down.
+
+Both guides ended with questions that went past usability. We asked whether a company-owned device would change how someone felt about using it, whether they would worry about a record of their language struggles reaching management, and whether the tool might make coworkers rely on it instead of trying to understand the person. The last question in each guide asked what a tool probably cannot fix no matter how well designed, which was deliberate: we wanted at least one question that could not be answered by agreeing with us.
+
+We built the questions against the course material on writing good interview questions, keeping them open and grounded in specific past events rather than hypotheticals where possible.
+
+### Running the interviews
+
+We interviewed six participants in this round. Three were people using English as an additional language describing their own experience at work, and three were coworkers or students who support colleagues through a language barrier. The non-native speakers carry most of the design evidence, since the supporters can only report what they observe from outside.
+
+### What we learned
+
+The thing we had not expected was how consistently participants rejected being singled out. Two independently said they would not want a tool identified with international employees, and one imagined colleagues saying it is the robot for people who cannot speak English. That lined up with the peer feedback from Week 5 about native speakers also not knowing jargon, and pointed the same way.
+
+### Decision and reflection
+
+We had transcripts but not yet an analysis. Interpreting them, and working out what they meant for the shape of the tool, is where Week 7 starts.
+
+**Evidence:** [Round 1 interview synthesis](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/research/interviews/interviewround1.md) · Interview guides, Week 6
+
+---
 
 ## Week 7 — From language learning to participation in a real conversation
 
