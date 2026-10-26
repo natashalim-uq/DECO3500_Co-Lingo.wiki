@@ -318,7 +318,7 @@ In preparation for the Week 12 tradeshow, we developed **BMO poster materials**,
 
 ![Team 05 BMO poster](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/tradeshow/DECO3500%20Team%2005%20BMO%20Poster%201.png)
 
-*Figure 5. One of our BMO poster designs. The [repository tradeshow folder](https://github.com/natashalim-uq/DECO3500_Co-Lingo/tree/main/tradeshow) contains both versions and the combined PDF.*
+*Figure 5. One of our BMO poster designs. The page: [[Posters]] contains both versions.*
 
 Our presentation concept focused on a simple workplace scenario: one coworker uses unfamiliar jargon, the newcomer seeks a plain-language explanation, and the people then confirm the intended action. This emphasises the **social outcome** rather than suggesting that a standalone vocabulary score or a cute robot face is sufficient to demonstrate success.
 
