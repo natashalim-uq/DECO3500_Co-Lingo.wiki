@@ -8,7 +8,7 @@
 **Related Wiki pages:** [[Design-Process-Overview]] · [[Ethical-Considerations]]  
 **Project repository:** [DECO3500_Co-Lingo](https://github.com/natashalim-uq/DECO3500_Co-Lingo)
 
-> **Reading this journal:** Weeks **1–6 are ....... Weeks **7–12** record our development of a Figma corporate-vocabulary app, our experience with a cardboard/ChatGPT prototype, the decision to focus on a physical BMO companion, and the Week 12 tradeshow. Our primary evidence includes interview syntheses and prototype-test notes. We distinguish **what was made**, **what participants suggested**, and **what remains a future concept**. Exact meeting dates, individual contributions and permissions for publicly shared research evidence should be checked against original team records.
+> **Reading this journal:** Weeks **1–6 are ....... Weeks **7–12** record our development of a Figma corporate-vocabulary app, our experience with a cardboard/ChatGPT prototype, the decision to focus on a physical BMO companion, and the Week 12 tradeshow. Our primary evidence includes interview syntheses and prototype-test notes. We distinguish **what was made**, **what participants suggested**, and **what remains a future concept**.
 
 ## Project timeline at a glance
 
