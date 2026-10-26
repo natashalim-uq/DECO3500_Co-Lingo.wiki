@@ -246,7 +246,7 @@ This concern is consistent with our primary evidence: [Round 1 interviews](https
 
 At the **Week 8 second team stand-up/design exhibit** (as recorded by the team), we demonstrated an early **physical cardboard robot** with a screen. We used **ChatGPT as the prototype's explanation interface**: a participant could speak, ask what a corporate expression meant and receive an explanation. This let us demonstrate the concept quickly without pretending that we had already built a complete autonomous conversational system.
 
-![First cardboard BMO prototype with inserted screen](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/wiki-import/assets/BMO_week08_cardboard_prototype.jpg)
+![First cardboard BMO prototype with inserted screen](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototoype1_Full.jpeg)
 
 *Figure 3. Team photograph: early unpainted cardboard BMO with an inserted display. It illustrates the transition from an app-only exploration to a tangible workplace companion (exact capture date to confirm with team records).*
 
