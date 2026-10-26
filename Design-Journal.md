@@ -292,7 +292,7 @@ We shifted our priority away from making the standalone Figma learning app the f
 
 The team worked through physical prototyping and interface questions, including screen visibility, how a person addresses BMO, and how the device might communicate a short answer. The later turquoise cardboard construction, screen placement and decorative details documented in our prototype photographs make the change in physical identity visible. **The precise date of the photographed build should be checked before using it as definitive Week 10 meeting evidence.**
 
-![Refined turquoise physical BMO, screen not yet displaying an explanation](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/wiki-import/assets/BMO_refined_turquoise_physical_prototype.jpg)
+![Refined turquoise physical BMO, screen not yet displaying an explanation](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype3_Cropped.png?raw=true)
 
 *Figure 4. Team photograph of the refined turquoise BMO body, integrated screen and colourful appendages. This illustrates the physical-design iteration; it is not evidence of autonomous language processing.*
 
