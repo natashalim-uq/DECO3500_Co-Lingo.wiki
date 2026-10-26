@@ -1,7 +1,7 @@
 **Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** 05
 
 ---
-## Weeks (3-12)
+## Full Design Journey from Weeks (2-12)
 ---
 
 **Project:** Co-Lingo — BMO, a contextual workplace-language companion  
