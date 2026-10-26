@@ -1,4 +1,4 @@
-**Project:** Co-Lingo / BMO · **Team:** 05
+**Project:** Co-Lingo / BMO · **Domain:** Workplace onboarding and corporate jargon · **Team:** 05
 
 ---
 
