@@ -267,7 +267,7 @@ At the **Week 8 second team stand-up and design exhibit**, we demonstrated an ea
 
 | | |
 | --- | --- |
-| ![Prototype 1 sketch](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototype1_Sketch.jpg) | ![Prototype 1 build](https://raw.githubusercontent.com/natashalim-uq/DECO3500_Co-Lingo/main/prototype/Prototoype1_Full.jpeg) |
+| ![Prototype 1 sketch](https://github.com/natashalim-uq/DECO3500_Co-Lingo/blob/main/prototype/Prototype1_Sketch.png) |
 
 *Figure 7. Left: the Prototype 1 sketch, showing the trolley base, the screen position and the yarn handle. Right: the build itself, an unpainted cardboard body with an inserted display.*
 
